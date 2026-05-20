@@ -50,7 +50,7 @@ The project focuses on analyzing tourism statistics in Türkiye using real-world
 
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/ErbolZhanyshov/turkiye-tourism-analysis.git
 ```
 ```bash
 pip install pandas matplotlib beautifulsoup4 requests
@@ -68,7 +68,7 @@ pip install pandas matplotlib beautifulsoup4 requests
 
 ## 👨‍💻 Authors
 
-- Erbol Baktygulovich
-- Omer ...
+- Erbol Zhanyshov
+- Omer S.Gouda
 
 ---
